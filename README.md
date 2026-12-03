@@ -4,7 +4,7 @@
 
 <img align="left" width="13%" src="./dummy.png" style="margin-right: 13px; margin-bottom: 13px;"/>
 
-I'm an MD/PhD candidate at the University of Toledo studying bioinformatics, clinical epidemiology, and translational research. While I work in the Cognitive Disorders Research Lab under Dr. Robert McCullumsmith, my main thesis focuses on developing a biomarker to predict renal transplant rejection prior to transplantation.
+I'm an MD/PhD candidate at the University of Toledo studying bioinformatics, clinical epidemiology, and translational research. While I work in the Cognitive Disorders Research Lab under Dr. Robert McCullumsmith, my main thesis focuses on developing a biomarker to predict renal transplant rejection prior to transplantation. I'm in the last year of my PhD, defending in March 2027, then returning to MD training.
 
 In addition, I work with large-scale data platforms such as TriNetX and iLINCS to further enhance my research.
 
@@ -23,9 +23,9 @@ I am currently the Director of Operations of the Kinomic Core Facility and am al
 ## Tools
 
 <div align="Left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" title="Linux" alt="Linux" width="50" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" title="Linux" alt="Linux" width="50" height="50"/>
-  <img src= "./TriNetX-Logo-Vertical-BK.png" title="Linux" alt="Linux" width="70" height="70"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" title="R" alt="R" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" title="RStudio" alt="RStudio" width="50" height="50"/>
+  <img src= "./TriNetX-Logo-Vertical-BK.png" title="TriNetX" alt="TriNetX" width="70" height="70"/>
 </div>
 
 ## 📝 Recent Publications
@@ -37,11 +37,11 @@ I am currently the Director of Operations of the Kinomic Core Facility and am al
 </picture>
 
 <!--PUBMED_START-->
+- [Impact of Documented Penicillin Allergy Label on Clinical Outcomes and Antibiotic Utilization in Adults With Human Immunodeficiency Virus and Subsequent Bacterial Pneumonia.](https://pubmed.ncbi.nlm.nih.gov/43122013/)
+- [Distinct Transcriptional Responses to 17β-Estradiol in Human Meniscal Fibrochondrocytes from a Female and a Male Donor.](https://pubmed.ncbi.nlm.nih.gov/43028127/)
+- [Real-World Clinical Datasets in Practice: Applications for Learners, Clinician-Educators, and Health Services Teams.](https://pubmed.ncbi.nlm.nih.gov/42231034/)
 - [Multi-Omic Analysis of Glutamate Excitotoxicity in Primary Neuronal Cultures.](https://pubmed.ncbi.nlm.nih.gov/40476344/)
 - [Functional kinome profiling reveals brain protein kinase signaling pathways and gene networks altered by acute voluntary exercise in rats.](https://pubmed.ncbi.nlm.nih.gov/40233052/)
-- [Neuronal alterations in AKT isotype expression in schizophrenia.](https://pubmed.ncbi.nlm.nih.gov/39424930/)
-- [Transcriptomic Analysis of Metastatic Uveal Melanoma and Differences in Male and Female Patients.](https://pubmed.ncbi.nlm.nih.gov/38944422/)
-- [Neuronal alterations in AKT isotype expression in schizophrenia.](https://pubmed.ncbi.nlm.nih.gov/38559131/)
 <!--PUBMED_END-->
 
 
