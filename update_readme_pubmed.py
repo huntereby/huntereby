@@ -7,7 +7,7 @@ os.environ['SSL_CERT_FILE'] = certifi.where()
 Entrez.email = "youremail@example.com"  # <-- Replace this with your real email
 
 # Search for recent publications by Hunter Eby
-search_term = "Eby H[Author]"
+search_term = "Eby HM[Author]"
 handle = Entrez.esearch(db="pubmed", term=search_term, sort="pub date", retmax=5)
 record = Entrez.read(handle)
 pmids = record["IdList"]
